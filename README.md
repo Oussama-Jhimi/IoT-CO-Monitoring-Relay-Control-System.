@@ -5,7 +5,7 @@ This repository contains the hardware design files for a custom PCB developed wi
 - **ESP32 microcontroller** – for data acquisition, WiFi communication, and relay control  
 - **MH-Z19 CO₂ sensor** – for real-time CO₂ monitoring  
 - **6 relays** – for remote switching and automation  
-- **Power management section** – regulated 5V and 3.3V supply for ESP32 and peripherals  
+ 
 
 ---
 
